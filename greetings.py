@@ -18,3 +18,5 @@ if __name__ == "__main__":
 def say_goodbye():
     return "Goodbye!"
 
+def hi_baby():
+    pass
