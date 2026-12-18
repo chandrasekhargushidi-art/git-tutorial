@@ -3,9 +3,9 @@
 A greetings module for practicing Git operations.
 """
 
-def greet(name):
+def greet(name:str)-> str:
     """Return a personalized greeting."""
-    return f"Hello, {name}!"
+    return f"Hello, {name}! Welcome to our applications."
 
 def farewell(name):
     """Return a personalized farewell."""
@@ -14,3 +14,7 @@ def farewell(name):
 if __name__ == "__main__":
     print(greet("Student"))
     print(farewell("Student"))
+# Updated for testing DocBot
+def say_goodbye():
+    return "Goodbye!"
+
