@@ -15,8 +15,4 @@ if __name__ == "__main__":
     print(greet("Student"))
     print(farewell("Student"))
 # Updated for testing DocBot
-def say_goodbye():
-    return "Goodbye!"
 
-def hi_baby():
-    pass
